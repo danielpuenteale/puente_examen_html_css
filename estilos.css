@@ -154,11 +154,15 @@ thead {
   padding: 3px;
 }
 
-.input{
-    position: absolute;
-    top: 2550px;
+.input {
+  position: absolute;
+  top: 2550px;
 }
 
-.accepto{
-    margin-left: 30px;
+.accepto {
+  margin-left: 30px;
+}
+
+@media (min-width: 768px) {
+    
 }
