@@ -1,0 +1,164 @@
+body {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+}
+
+.pag {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #181724;
+  width: 400px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-right: 40px;
+  gap: 40px;
+}
+
+.btn1 {
+  background-color: #caff52;
+  border-radius: 2px;
+  border-style: none;
+  padding: 7px;
+  padding-right: 25px;
+  padding-left: 10px;
+}
+
+.flecha {
+  width: 19px;
+  height: 22px;
+  position: absolute;
+  margin-left: 270px;
+  top: 89px;
+}
+
+.img_nova {
+  width: 200px;
+}
+
+li {
+  color: white;
+}
+
+.p_edicion {
+  color: white;
+}
+
+.futur {
+  color: white;
+}
+
+.jornada {
+  color: white;
+}
+
+.contenido {
+  margin-left: 20px;
+}
+
+.btn2 {
+  background-color: #caff52;
+  border-radius: 2px;
+  border-style: none;
+  padding: 7px;
+  padding-right: 25px;
+  padding-left: 10px;
+}
+
+.flecha2 {
+  position: absolute;
+  width: 28px;
+  margin-left: -25px;
+}
+
+.hero {
+  width: 360px;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  border-radius: 10px;
+}
+
+.fondo_amarillo {
+  background-color: #caff52;
+  padding-right: 20px;
+  padding-left: 0px;
+}
+
+.segundo_li {
+  color: black;
+}
+
+.web {
+  width: 360px;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  border-radius: 10px;
+}
+
+.fondo_blanco {
+  background-color: rgb(255, 255, 255);
+  padding-top: 20px;
+  margin-left: -20px;
+  margin-bottom: -20px;
+}
+
+.contenido_2 {
+  margin-left: 20px;
+}
+
+.btn3 {
+  background-color: #caff52;
+  border-radius: 2px;
+  border-style: none;
+  padding: 7px;
+  padding-left: 10px;
+  position: absolute;
+  top: 600px;
+  left: 280px;
+}
+
+.design {
+  width: 360px;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  border-radius: 10px;
+}
+
+.robot {
+  width: 360px;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  border-radius: 10px;
+}
+
+table,
+th,
+td {
+  border: 1px solid;
+  padding: 3px;
+}
+
+thead {
+  background-color: #181724;
+  color: white;
+  padding: 3px;
+}
+
+.input{
+    position: absolute;
+    top: 2550px;
+}
+
+.accepto{
+    margin-left: 30px;
+}
